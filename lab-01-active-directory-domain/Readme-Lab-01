@@ -41,7 +41,6 @@ Built an isolated client–server Active Directory lab in Oracle VirtualBox to p
 ---
 
 ## Verification Screenshots
-*(Upload these three screenshots into a `screenshots/` folder inside this lab directory on GitHub)*
 
 * `screenshots/01-dc01-network.png` — `hostname` (`DC01`) and `ipconfig` confirming static IP `192.168.50.10` on `LabNet`.
 * `screenshots/02-dc01-adds-dhcp.png` — Active Directory Users and Computers (`lab.local`) alongside the active `LabNet-Clients` DHCP scope.
