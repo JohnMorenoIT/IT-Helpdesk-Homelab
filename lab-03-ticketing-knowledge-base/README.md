@@ -53,7 +53,6 @@ Configured a live IT Help Desk ticketing workflow in **Spiceworks Cloud Help Des
 ---
 
 ## Verification Screenshots
-*(Upload these two screenshots into `lab-03-ticketing-knowledge-base/screenshots/` on GitHub)*
 
 * `screenshots/01-spiceworks-ticket-queue.png` — Spiceworks `All Tickets` view showing IDs #3–#7, Priorities, Categories, Statuses, Response Time, and Close Time.
 * `screenshots/02-ticket-resolution-notes.png` — Ticket #3 showing user-facing **Public comment** alongside technical **Internal note**.
