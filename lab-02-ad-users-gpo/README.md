@@ -32,7 +32,6 @@ Configured an enterprise-style Active Directory Organizational Unit (OU) structu
 ---
 
 ## Verification Screenshots
-*(Upload these three screenshots into `lab-02-ad-users-gpo/screenshots/` on GitHub)*
 
 * `screenshots/01-aduc-ous-users.png` — ADUC showing `_Corp` OU hierarchy, `GG_Sales_Team`, and `Sarah Jenkins`.
 * `screenshots/02-aduc-account-unlock.png` — `Sarah Jenkins` Account Properties showing active domain lockout state prior to unlock.
