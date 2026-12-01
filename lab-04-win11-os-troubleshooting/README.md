@@ -25,7 +25,7 @@ Performed hands-on Windows 11 OS diagnostics, log triage, system file integrity 
      reg unload HKLM\OFFLINE
      wpeutil reboot
      ```
-4. Signed into `Administrator`, granted local admin rights to the primary user (`net localgroup Administrators <username> /add`), and captured a clean VirtualBox snapshot.
+4. Signed into `Administrator`, granted local admin rights to the primary user (`net localgroup Administrators sjenkins /add`), and captured a clean VirtualBox snapshot.
 
 ### 2. Event Viewer Error Simulation & Log Triage
 1. Opened an elevated Command Prompt (**Run as administrator**) and generated a simulated application crash event:
@@ -53,7 +53,6 @@ Performed hands-on Windows 11 OS diagnostics, log triage, system file integrity 
 ---
 
 ## Verification Screenshots
-*(Upload screenshots into `lab-04-win11-os-troubleshooting/screenshots/` on GitHub)*
 
 * `screenshots/01-hive-admin-settings.png` — WinRE Command Prompt and offline `SAM` registry edit (`000001F4` binary value `F` updated to `10`).
 * `screenshots/02-event-viewer-error.png` — Event Viewer displaying the filtered `LabTestApp` Event ID `101` error log.
