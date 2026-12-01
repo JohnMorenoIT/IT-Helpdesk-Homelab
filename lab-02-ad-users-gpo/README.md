@@ -34,13 +34,13 @@ Configured an enterprise-style Active Directory Organizational Unit (OU) structu
 ## Verification Screenshots
 
 ### 1. `_Corp` OU Hierarchy, `GG_Sales_Team` & Test Users
-[screenshots/01-aduc-ous-users.png]
+![`_Corp` OU Hierarchy, `GG_Sales_Team` & Test Users](screenshots/01-aduc-ous-users.png)
 
 ### 2. Domain Account Lockout & ADUC Unlock Workflow
-[screenshots/02-aduc-account-unlock.png]
+![Domain Account Lockout & ADUC Unlock Workflow](screenshots/02-aduc-account-unlock.png)
 
 ### 3. `Map Sales Drive` GPO Applied (`S:` Drive)
-[screenshots/03-gpo-mapped-drive.png]
+![`Map Sales Drive` GPO Applied (`S:` Drive)](screenshots/03-gpo-mapped-drive.png)
 
 ---
 
