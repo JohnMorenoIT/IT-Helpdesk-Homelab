@@ -33,9 +33,14 @@ Configured an enterprise-style Active Directory Organizational Unit (OU) structu
 
 ## Verification Screenshots
 
-* `screenshots/01-aduc-ous-users.png` — ADUC showing `_Corp` OU hierarchy, `GG_Sales_Team`, and `Sarah Jenkins`.
-* `screenshots/02-aduc-account-unlock.png` — `Sarah Jenkins` Account Properties showing active domain lockout state prior to unlock.
-* `screenshots/03-gpo-mapped-drive.png` — `WIN11-01` showing `gpresult /r` (`Map Sales Drive` applied, `GG_Sales_Team` membership) alongside `Sales Shared Drive (S:)` in File Explorer.
+### 1. `_Corp` OU Hierarchy, `GG_Sales_Team` & Test Users
+[screenshots/01-aduc-ous-users.png]
+
+### 2. Domain Account Lockout & ADUC Unlock Workflow
+[screenshots/02-aduc-account-unlock.png]
+
+### 3. `Map Sales Drive` GPO Applied (`S:` Drive)
+[screenshots/03-gpo-mapped-drive.png]
 
 ---
 
