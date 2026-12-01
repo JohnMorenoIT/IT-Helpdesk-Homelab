@@ -21,10 +21,10 @@ Hands-on Tier 1 IT Help Desk home lab built in **Oracle VirtualBox 7.2.22** to p
 
 | # | Lab | Focus Areas | Status |
 | :--- | :--- | :--- | :--- |
-| **1** | [Active Directory Domain, DNS \& DHCP](https://www.google.com/search?q=./lab-01-active-directory-domain/) | AD DS promotion, DNS forward/reverse zones, DHCP scope, domain join | **Complete** |
-| **2** | [AD OUs, User Lifecycle \& Group Policy](https://www.google.com/search?q=./lab-02-ad-users-gpo/) | `_Corp` OU hierarchy, security groups, account lockout/unlock, mapped-drive GPO (`S:`) | **Complete** |
-| **3** | [IT Ticketing Queue \& Knowledge Base SOPs](https://www.google.com/search?q=./lab-03-ticketing-knowledge-base/) | Ticket triage, SLA/priority routing, escalation notes, Tier 1 KB SOPs | **Complete** |
-| **4** | [Windows 11 OS Troubleshooting \& WinRE Recovery](https://www.google.com/search?q=./lab-04-win11-os-troubleshooting/) | WinRE offline `SAM` admin recovery, Event Viewer filtering, `DISM`, `sfc /scannow`, Safe Mode | **Complete** |
+| **1** | [Active Directory Domain, DNS \& DHCP](./lab-01-active-directory-domain/) | AD DS promotion, DNS forward/reverse zones, DHCP scope, domain join | **Complete** |
+| **2** | [AD OUs, User Lifecycle \& Group Policy](./lab-02-ad-users-gpo/) | `_Corp` OU hierarchy, security groups, account lockout/unlock, mapped-drive GPO (`S:`) | **Complete** |
+| **3** | [IT Ticketing Queue \& Knowledge Base SOPs](./lab-03-ticketing-knowledge-base/) | Ticket triage, SLA/priority routing, escalation notes, Tier 1 KB SOPs | **Complete** |
+| **4** | [Windows 11 OS Troubleshooting \& WinRE Recovery](./lab-04-win11-os-troubleshooting/) | WinRE offline `SAM` admin recovery, Event Viewer filtering, `DISM`, `sfc /scannow`, Safe Mode | **Complete** |
 | **5** | Cloud Identity & Access Management (Microsoft Entra ID) | Cloud users/groups, MFA enforcement, RBAC, self-service password reset | *Planned* |
 
 ---
