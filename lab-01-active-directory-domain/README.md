@@ -42,10 +42,14 @@ Built an isolated client–server Active Directory lab in Oracle VirtualBox to p
 
 ## Verification Screenshots
 
-* `screenshots/01-dc01-network.png` — `hostname` (`DC01`) and `ipconfig` confirming static IP `192.168.50.10` on `LabNet`.
-* `screenshots/02-dc01-adds-dhcp.png` — Active Directory Users and Computers (`lab.local`) alongside the active `LabNet-Clients` DHCP scope.
-* `screenshots/03-win11-domain-join.png` — Side-by-side view of `DC01` and `WIN11-01` confirming `Host Name: WIN11-01` and `Domain: lab.local`.
+### 1. DC01 Network & Host-Only Static IP Configuration
+[screenshots/01-DC01-network.png]
 
+### 2. AD DS, DNS & DHCP Services Running on DC01
+[screenshots/02-DC01-adds-dhcp.png]
+
+### 3. WIN11-01 Joined to `lab.local`
+[screenshots/03-WIN11-01-domain-join.png]
 ---
 
 ## Troubleshooting Log ("What Broke & How I Fixed It")
