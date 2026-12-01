@@ -46,10 +46,10 @@ Built an isolated client–server Active Directory lab in Oracle VirtualBox to p
 ![DC01 Network & Host-Only Static IP Configuration](screenshots/01-DC01-network.png)
 
 ### 2. AD DS, DNS & DHCP Services Running on DC01
-[screenshots/02-DC01-adds-dhcp.png]
+![AD DS, DNS & DHCP Services Running on DC01](screenshots/02-DC01-adds-dhcp.png)
 
 ### 3. WIN11-01 Joined to `lab.local`
-[screenshots/03-WIN11-01-domain-join.png]
+![WIN11-01 Joined to `lab.local`](screenshots/03-WIN11-01-domain-join.png)
 
 ---
 
