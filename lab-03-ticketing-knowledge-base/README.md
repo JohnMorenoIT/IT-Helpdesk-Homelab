@@ -55,7 +55,7 @@ Configured a live IT Help Desk ticketing workflow in **Spiceworks Cloud Help Des
 ## Verification Screenshots
 
 ### 1. Spiceworks Cloud Ticket Queue
-[screenshots/01-spiceworks-ticket-queue.png]
+![Spiceworks Cloud Ticket Queue](screenshots/01-spiceworks-ticket-queue.png)
 
 ### 2. Ticket Resolution Notes & Escalation Documentation
-[screenshots/02-ticket-resolution-notes.png]
+![Ticket Resolution Notes & Escalation Documentation](screenshots/02-ticket-resolution-notes.png)
