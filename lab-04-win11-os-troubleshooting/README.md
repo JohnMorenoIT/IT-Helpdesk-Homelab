@@ -55,13 +55,13 @@ Performed hands-on Windows 11 OS diagnostics, log triage, system file integrity 
 ## Verification Screenshots
 
 ### 1. WinRE Command Prompt & Offline `SAM` Registry Edit (`000001F4`)
-[screenshots/01-hive-admin-settings.png]
+![WinRE Command Prompt & Offline `SAM` Registry Edit (`000001F4`)](screenshots/01-hive-admin-settings.png)
 
 ### 2. Event Viewer Filtered `LabTestApp` Error (`Event ID 101`)
-[screenshots/02-event-viewer-errors.png]
+![Event Viewer Filtered `LabTestApp` Error (`Event ID 101`)](screenshots/02-event-viewer-errors.png)
 
 ### 3. `DISM` & `sfc /scannow` System Integrity Verification
-[screenshots/03-sfc-dism-repair.png]
+![`DISM` & `sfc /scannow` System Integrity Verification](screenshots/03-sfc-dism-repair.png)
 
 ### 4. `WIN11-01` Safe Mode Verification
 [screenshots/04-safe-mode-boot.png]
