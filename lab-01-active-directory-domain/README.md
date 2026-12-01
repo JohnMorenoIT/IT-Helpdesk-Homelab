@@ -42,7 +42,8 @@ Built an isolated client–server Active Directory lab in Oracle VirtualBox to p
 
 ## Verification Screenshots
 
-### 1. ![DC01 Network & Host-Only Static IP Configuration](screenshots/01-DC01-network.png)
+### 1. DC01 Network & Host-Only Static IP Configuration
+![DC01 Network & Host-Only Static IP Configuration](screenshots/01-DC01-network.png)
 
 ### 2. AD DS, DNS & DHCP Services Running on DC01
 [screenshots/02-DC01-adds-dhcp.png]
