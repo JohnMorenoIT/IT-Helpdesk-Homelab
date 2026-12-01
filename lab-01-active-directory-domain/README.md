@@ -50,6 +50,7 @@ Built an isolated client–server Active Directory lab in Oracle VirtualBox to p
 
 ### 3. WIN11-01 Joined to `lab.local`
 [screenshots/03-WIN11-01-domain-join.png]
+
 ---
 
 ## Troubleshooting Log ("What Broke & How I Fixed It")
