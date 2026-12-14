@@ -32,7 +32,7 @@ Extended my on-premises Active Directory lab into cloud identity management usin
 ## Verification Screenshots
 
 ### 1. User Profile & Properties (`Mark Test`)
-[screenshots/01-user-created.png]
+[screenshots/01_Entra_User_Create.png]
 
 ### 2. Security Group Membership
 [screenshots/02-security-group.png]
