@@ -31,14 +31,15 @@ Extended my on-premises Active Directory lab into cloud identity management usin
 
 ## Verification Screenshots
 
+
 ### 1. User Profile & Properties (`Mark Test`)
-[screenshots/01_Entra_User_Create.png]
+![User Profile & Properties ('Mark Test')](screenshots/01_Entra_User_Create.png)
 
 ### 2. Security Group Membership
-[screenshots/02-security-group.png]
+![Security Group Membership](screenshots/02_Entra_Add_Group_Member.png)
 
 ### 3. Authentication Methods & MFA Triage
-[screenshots/03-mfa-triage.png]
+![Authentication Methods & MFA Triage](screenshots/03_Entra_MFA_Revoke_Reregister.png)
 
 ### 4. Assigned Roles & Least-Privilege RBAC
-[screenshots/04-rbac-roles.png]
+![Assigned Roles & Least-Privilege RBAC](screenshots/04_Entra_Add_Helpdesk_Role.png)
